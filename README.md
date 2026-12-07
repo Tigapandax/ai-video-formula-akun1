@@ -11,6 +11,7 @@ Template: [sheet] + [one action] + 'same cat, same scarf, smooth slow motion'. S
 Sound: Milo voice = saved ElevenLabs 'warm young cat' preset, reused verbatim; rain loop -18dB; one Suno 'gentle piano rain 70bpm' under all scenes.
 S1 'walks alone in gentle rain, unlit lantern'. S2 'lantern glows warm gold, rain turns to sparkles, Milo meows once' + chime. S3 'shares light with friends under one umbrella' + music +2dB.
 Carry-over: seed + ref + last-frame chain fixed; only the action clause changes.
+Export: H.264, 16Mbps, Topaz 2x.
 
 ## Run it
 

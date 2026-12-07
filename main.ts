@@ -8,9 +8,10 @@ Tools: Flux stills -> Kling 2.1 -> ElevenLabs -> Suno -> CapCut. Settings: 9:16 
 Template: [sheet] + [one action] + 'same cat, same scarf, smooth slow motion'. Steps: 1 sheet (front/side/3-4) 2 still 3 animate 4 last frame = next start 5 audio 6 check vs sheet, redo drift.
 Sound: Milo voice = saved ElevenLabs 'warm young cat' preset, reused verbatim; rain loop -18dB; one Suno 'gentle piano rain 70bpm' under all scenes.
 S1 'walks alone in gentle rain, unlit lantern'. S2 'lantern glows warm gold, rain turns to sparkles, Milo meows once' + chime. S3 'shares light with friends under one umbrella' + music +2dB.
-Carry-over: seed + ref + last-frame chain fixed; only the action clause changes.`;
+Carry-over: seed + ref + last-frame chain fixed; only the action clause changes.
+Export: H.264, 16Mbps, Topaz 2x.`;
 const MAX = 1000;
-const REQUIRED = ["Seed 4217", "milo-ref.png", "S1", "S2", "S3", "24fps", "ElevenLabs", "Template"];
+const REQUIRED = ["Seed 4217", "milo-ref.png", "S1", "S2", "S3", "24fps", "ElevenLabs", "Template", "H.264"];
 
 function validate(s: string): void {
   if (!s.trim()) throw new Error("entry must not be blank");
